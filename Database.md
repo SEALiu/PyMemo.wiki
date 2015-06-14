@@ -1,4 +1,4 @@
-**library表设计**
+**library**
 
 	CREATE TABLE library (
 		libId text PRIMARY KEY NOT NULL UNIQUE,
@@ -13,7 +13,7 @@
 		isShowRest boolean DEFAULT True
 	)
 
-**record表设计**
+**record**
 
 	CREATE TABLE record (
 		recordId text PRIMARY KEY NOT NULL UNIQUE,
