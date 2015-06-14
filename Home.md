@@ -1,28 +1,36 @@
 Welcome to the PyMemo wiki!
 
-###主要的功能分为两大块——管理和学习
+### Spaced repetition
 
-####管理
----
+More Info: [Spaced repetition on Wiki](https://en.m.wikipedia.org/wiki/Spaced_repetition)
 
-- 用户自己添加词库
-- 用户自己向词库中添加记录/单词
-- 对词库/记录进行管理（其中包括:）
-    - 修改词库/记录的部分可以允许被修改
-    - 查看词库/记录的详细信息
-    - 删除词库/记录
-    - 对指定的词库进行学习偏好的设置
-    - 对数据库的优化操作
+### Alogrithm SM-2
 
-#### 学习
----
+	I(1) = 1
+	I(2) = 6
+	for n>2 : I(n) = I(n-1) × EF
 
-- 主动召回测试
-    - 主动召回测试比较被动的学习更有效地建立强有力的记忆
-    - 召回模式通过持续的增加再次记忆的机会来增强记忆
-    - 当用户无法回答一个问题的时候，学习的内容将被主动召回以便再次复习或者重新学习它。
-- 间隔重复（采用SM-2算法）
+	EF = 2.5
+	EF' = EF - 0.8 + 0.25 × q - 0.02 × q^2
 
-#### 下面是软件的使用说明
----
+	if EF < 1.3 : EF = 1.3
 
+	EXPLAIN: 
+	q is the quality of repetition response in 0 ~ 5 grade scale.
+
+	5: perfect Respose.
+	.
+	.
+	.
+	.
+	0: complete blackout.
+
+
+	REDUCED FORM：
+
+	Easy(5)
+	Good(4)
+	Hard(3)
+	Again(2/1/0)
+
+More Info: [SuperMemo 2](http://www.supermemo.com/english/ol/sm2.htm)
